@@ -1,1 +1,14 @@
-{ "name": "ab-test-math", "version": "1.0.0", "type": "module", "license": "MIT", "exports": "./src/index.js", "scripts": { "test": "node --test" } }
+{
+  "name": "ab-test-math",
+  "version": "2.0.0",
+  "description": "Plan and read A/B tests for online stores: sample size, split check, exact test, chance to win, money impact. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./src/index.js" } },
+  "types": "./index.d.ts",
+  "files": ["src", "index.d.ts", "CHANGELOG.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "keywords": ["ab-testing", "cro", "statistics", "sample-size", "bayesian", "ecommerce", "shopify"],
+  "scripts": { "test": "node --test" }
+}
